@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Receipts",
+        "description": "Choose the persons who may hand in receipts. Their uploads go to /media/bonnetjes/<first name>/.",
+        "data": { "persons": "Persons" }
+      }
+    },
+    "abort": { "already_configured": "Already configured" }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Receipts",
+        "data": { "persons": "Persons" }
+      }
+    }
+  },
+  "services": {
+    "markeer_terugbetaald": {
+      "name": "Mark as reimbursed",
+      "description": "Move a person's open receipts (up to a moment, or all) to the 'terugbetaald' subfolder.",
+      "fields": {
+        "persoon": { "name": "Person", "description": "First-name slug (e.g. simon) or person entity ID." },
+        "tot": { "name": "Up to", "description": "Only receipts handed in up to this moment. Empty: all open receipts." }
+      }
+    },
+    "verwijder": {
+      "name": "Delete receipt",
+      "description": "Delete one receipt file (open or reimbursed).",
+      "fields": {
+        "persoon": { "name": "Person", "description": "First-name slug or person entity ID." },
+        "bestand": { "name": "File", "description": "File name, e.g. 2026-12-01_183012.jpg." }
+      }
+    }
+  }
+}

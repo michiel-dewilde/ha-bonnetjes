@@ -1,0 +1,14 @@
+{
+  "domain": "bonnetjes",
+  "name": "Bonnetjes",
+  "codeowners": ["@michiel-dewilde"],
+  "config_flow": true,
+  "dependencies": ["http", "frontend", "person"],
+  "documentation": "https://github.com/michiel-dewilde/ha-bonnetjes",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/michiel-dewilde/ha-bonnetjes/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

@@ -1,0 +1,23 @@
+markeer_terugbetaald:
+  fields:
+    persoon:
+      required: true
+      example: simon
+      selector:
+        text:
+    tot:
+      required: false
+      selector:
+        datetime:
+verwijder:
+  fields:
+    persoon:
+      required: true
+      example: simon
+      selector:
+        text:
+    bestand:
+      required: true
+      example: 2026-12-01_183012.jpg
+      selector:
+        text:

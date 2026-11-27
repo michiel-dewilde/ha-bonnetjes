@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Bonnetjes",
+        "description": "Kies de personen die bonnetjes mogen doorgeven. Hun foto's komen in /media/bonnetjes/<voornaam>/.",
+        "data": { "persons": "Personen" }
+      }
+    },
+    "abort": { "already_configured": "Al ingesteld" }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Bonnetjes",
+        "data": { "persons": "Personen" }
+      }
+    }
+  },
+  "services": {
+    "markeer_terugbetaald": {
+      "name": "Markeer als terugbetaald",
+      "description": "Verplaats de open bonnetjes van een persoon (tot een bepaald moment, of alle) naar de submap 'terugbetaald'.",
+      "fields": {
+        "persoon": { "name": "Persoon", "description": "Voornaam (bv. simon) of person-entiteit." },
+        "tot": { "name": "Tot", "description": "Alleen bonnetjes doorgegeven tot dit moment. Leeg: alle open bonnetjes." }
+      }
+    },
+    "verwijder": {
+      "name": "Bonnetje verwijderen",
+      "description": "Verwijder één bonnetje (open of terugbetaald).",
+      "fields": {
+        "persoon": { "name": "Persoon", "description": "Voornaam of person-entiteit." },
+        "bestand": { "name": "Bestand", "description": "Bestandsnaam, bv. 2026-12-01_183012.jpg." }
+      }
+    }
+  }
+}
